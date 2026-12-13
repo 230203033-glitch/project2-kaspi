@@ -1,0 +1,30 @@
+{
+  "audit": {
+    "raw_rows": 1515,
+    "duplicates_removed": 15,
+    "category_missing_filled": 5,
+    "invalid_or_missing_removed": 10,
+    "clean_rows": 1490
+  },
+  "columns": 16,
+  "local_n": 735,
+  "inter_n": 755,
+  "local_mean": 7.473027857142857,
+  "inter_mean": 3.960534087417219,
+  "diff": 3.5124937697256384,
+  "ci": [
+    2.0838979417803762,
+    4.941089597670901
+  ],
+  "t": 4.823130906083656,
+  "p1": 1.5672513855170166e-06,
+  "light_n": 684,
+  "heavy_n": 806,
+  "light_loss": 157,
+  "heavy_loss": 325,
+  "light_rate": 22.953216374269005,
+  "heavy_rate": 40.32258064516129,
+  "chi": 51.0079286854466,
+  "p2": 9.199362638227481e-13,
+  "min_expected": 221.26711409395972
+}
